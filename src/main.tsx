@@ -7,7 +7,7 @@ const root = document.getElementById('root')!
 const app = (
   <StrictMode>
     <App />
-  </StrictMode>,
+  </StrictMode>
 )
 if (root.hasChildNodes()) hydrateRoot(root, app)
 else createRoot(root).render(app)
